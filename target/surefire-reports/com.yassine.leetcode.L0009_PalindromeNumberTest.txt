@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.yassine.leetcode.L0009_PalindromeNumberTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.028 s -- in com.yassine.leetcode.L0009_PalindromeNumberTest
